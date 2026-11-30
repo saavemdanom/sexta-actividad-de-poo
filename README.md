@@ -61,4 +61,4 @@ Los diagramas de clases y de casos de uso están en la carpeta `diagramas/`.
 
 ## Autor
 
-Santi - Universidad Nacional de Colombia, sede Medellín.
+Santiago avendaño marin - Universidad Nacional de Colombia, sede Medellín.
